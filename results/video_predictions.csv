@@ -1,0 +1,11 @@
+Video,True_Label,Old_Pred,New_Pred,Old_Correct,New_Correct
+hello.mp4,hello.mp4,fail,hello,0,0
+no.mp4,no.mp4,fail,sorry,0,0
+sorry.mp4,sorry.mp4,unknown,thankyou,0,0
+thankyou.mp4,thankyou.mp4,fail,thankyou,0,0
+yes.mp4,yes.mp4,fail,sorry,0,0
+hello_flip.mp4,hello,fail,hello,0,1
+no_flip.mp4,no,fail,thankyou,0,0
+sorry_flip.mp4,sorry,unknown,thankyou,0,0
+thankyou_flip.mp4,thankyou,fail,thankyou,0,1
+yes_flip.mp4,yes,fail,yes,0,1

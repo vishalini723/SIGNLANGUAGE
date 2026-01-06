@@ -1,0 +1,5 @@
+Model Type,Dataset Type,Accuracy,Precision,Recall,F1-score
+Old Model,Static,0.9636015325670498,0.9599880529329599,0.9636015325670498,0.9555532749498267
+New Model,Static,0.8,0.6666666666666666,0.8,0.72
+Old Model,Video,0.0,0.0,0.0,0.0
+New Model,Video,0.4,0.3,0.4,0.3333333333333333
